@@ -1,0 +1,6 @@
+{
+  "name": "文章読解ゲーム",
+  "description": "タイトルを選択して文章を読む、シンプルで美しいUIの読書ゲームです。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
